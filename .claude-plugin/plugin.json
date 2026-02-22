@@ -1,0 +1,9 @@
+{
+  "name": "generate-docs",
+  "description": "Generate HLD and LLD documentation for any feature or system before writing code",
+  "version": "1.0.0",
+  "author": {
+    "name": "pappar"
+  },
+  "keywords": ["documentation", "hld", "lld", "architecture", "mermaid", "design"]
+}
